@@ -10,6 +10,8 @@ scoreboard objectives add dynamicEcosystemsLoaded dummy
 scoreboard objectives add gothicHorrorLoaded dummy
 scoreboard objectives add undeadExpandedLoaded dummy
 scoreboard objectives add ghostsAndGhoulsLoaded dummy
+scoreboard objectives add isSereneSeasonsPresent dummy
+scoreboard objectives add isWeather2Present dummy
 
 scoreboard objectives add averageTpsBlockDecay dummy
 scoreboard objectives add averageTpsBlockDecayWorker dummy
@@ -80,6 +82,7 @@ scoreboard objectives add 26 dummy
 scoreboard objectives add 32 dummy
 scoreboard objectives add 41 dummy
 scoreboard objectives add 50 dummy
+scoreboard objectives add 59 dummy
 scoreboard objectives add 60 dummy
 scoreboard objectives add 100 dummy
 scoreboard objectives add 106 dummy
@@ -92,6 +95,7 @@ scoreboard objectives add 256 dummy
 scoreboard objectives add 300 dummy
 scoreboard objectives add 312 dummy
 scoreboard objectives add 500 dummy
+scoreboard objectives add 960 dummy
 scoreboard objectives add 1000 dummy
 scoreboard objectives add 1001 dummy
 scoreboard objectives add 1966 dummy
@@ -147,6 +151,7 @@ scoreboard players set @e[tag=gstools_worker,type=marker] 32 32
 scoreboard players set @e[tag=gstools_worker,type=marker] 21 21
 scoreboard players set @e[tag=gstools_worker,type=marker] 41 41
 scoreboard players set @e[tag=gstools_worker,type=marker] 50 50
+scoreboard players set @e[tag=gstools_worker,type=marker] 59 59
 scoreboard players set @e[tag=gstools_worker,type=marker] 60 60
 scoreboard players set @e[tag=gstools_worker,type=marker] 100 100
 scoreboard players set @e[tag=gstools_worker,type=marker] 106 106
@@ -162,6 +167,7 @@ scoreboard players set @e[tag=gstools_worker,type=marker] 300 300
 
 scoreboard players set @e[tag=gstools_worker,type=marker] 312 312
 scoreboard players set @e[tag=gstools_worker,type=marker] 500 500
+scoreboard players set @e[tag=gstools_worker,type=marker] 960 960
 scoreboard players set @e[tag=gstools_worker,type=marker] 1000 1000
 scoreboard players set @e[tag=gstools_worker,type=marker] 1001 1001
 scoreboard players set @e[tag=gstools_worker,type=marker] 1966 1966
