@@ -5,6 +5,7 @@ automated_test
 automated_test_0
 automated_test_1
 automated_test_2
+upload_api.json
 java
 prior_tests
 prior_tests\*
@@ -52,3 +53,6 @@ logs
 libs
 java
 gen_forceload_random
+burnt_block.txt
+closestWeightOnRollCache.json
+config.pyl

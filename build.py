@@ -274,7 +274,7 @@ def compileDatapackIntoMod(folderName):
                             print("   --> Copying compiled mcfunction assets...")
                             os.system("robocopy \"..\\datapacks\\" + folderName + "\\data\" \".\\temp_dir\\data\" * /mir /xd \"%cd%\\temp_dir\\data\\" + folderName.replace("_", "") + "\\functions\"")
                             print("   --> Injecting logo...")
-                            os.system("copy \"alive_" + folderName + ".png\" \".\\temp_dir\\logo.png\" /y")
+                            os.system("copy \".\\images\\alive_" + folderName + ".png\" \".\\temp_dir\\logo.png\" /y")
                             print("   --> Injecting config defaults...")
                             os.system("copy \"config.pyl\" \".\\temp_dir\\config.pyl\" /y")
                             

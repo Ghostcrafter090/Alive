@@ -1,7 +1,7 @@
 import modules.pytools as pytools
 import os
 
-os.chdir("C:\\Users\\joshp\\curseforge\\minecraft\\Instances\\1.21.1 test\\saves\\Test\\datapacks_uncompiled\\gstools\\data\\gstools\\tags\\worldgen\\biome")
+os.chdir(".\\gstools\\data\\gstools\\tags\\worldgen\\biome")
 
 officialBiomeValues = """badlands 2 0
 bamboo_jungle 0.95 0.9
