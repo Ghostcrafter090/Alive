@@ -20,6 +20,7 @@ temp_dir_2
 _compiler_mcversion_jar.jar
 .compile_cache/*
 .github
+__pycache__
 
 basemod/forge/1.20/build
 basemod/forge/1.19.4/build
